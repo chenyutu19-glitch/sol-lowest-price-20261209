@@ -3,6 +3,11 @@
 
 Writes one line, 1-180 chars, to /output/entry.txt.
 No network, no randomness, no clock.
+
+Call: $58.20. Basis (2026-12-09): SOL ~$60.30, 24h range $58.54-$61.14;
+$58.50 support tested twice (Dec 7 low $58.94, Dec 8 low $58.58) after the
+$61 rejection, so a third test on weak momentum breaks lower, while the
+Dec 6 low of $56.49 bounds how far the flush goes.
 """
 import os
 
